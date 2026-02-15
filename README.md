@@ -31,7 +31,7 @@ Para compilar y ejecutar este proyecto necesitas:
 Sigue estos pasos para configurar el entorno desde cero.
 
 ### 1. Inicializar el Módulo de Go
-En la raíz del proyecto:
+En la raíz del proyecto:<br><br>
 go mod init rust-l-lexer
 
 
@@ -40,12 +40,12 @@ Ejecuta el comando de ANTLR para transformar la gramática .g4 en código Go.
 
 java -jar /ruta/a/antlr-4.13.1-complete.jar -Dlanguage=Go -o parser parser/RustL.g4
 
-Nota: Ajusta la ruta a tu archivo .jar de ANTLR.
+Nota: Ajusta la ruta a tu archivo .jar de ANTLR.<br>
 Este comando creará los archivos RustLLexer.go y RustLParser.go dentro de la carpeta parser/.
 
 
 ### 3. Instalar dependencias
-go get [github.com/antlr4-go/antlr/v4](https://github.com/antlr4-go/antlr/v4)
+go get [github.com/antlr4-go/antlr/v4](https://github.com/antlr4-go/antlr/v4)<br>
 go mod tidy
 
 
@@ -59,11 +59,11 @@ go run main.go tests/input.l
 
 ## Salida Esperada
 
-Type: KW_FN           Text: "fn"
-Type: ID              Text: "main"
-Type: OP_LPAREN       Text: "("
-Type: OP_RPAREN       Text: ")"
-Type: OP_LBRACE       Text: "{"
-Type: KW_LET          Text: "let"
-Type: KW_MUT          Text: "mut"
+Type: KW_FN           Text: "fn"<br>
+Type: ID              Text: "main"<br>
+Type: OP_LPAREN       Text: "("<br>
+Type: OP_RPAREN       Text: ")"<br>
+Type: OP_LBRACE       Text: "{"<br>
+Type: KW_LET          Text: "let"<br>
+Type: KW_MUT          Text: "mut"<br>
 ...
