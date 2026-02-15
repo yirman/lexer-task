@@ -1,4 +1,4 @@
-# Rust-L Lexer (Go Implementation)
+# Rust-L Lexer (Golang)
 
 Este proyecto implementa un **Analizador Léxico (Lexer)** para el lenguaje "L", un subconjunto estricto del lenguaje de programación **Rust**.
 
